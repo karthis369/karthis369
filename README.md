@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Karthik ML 👋
 
-<!--
-**karthis369/karthis369** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I think beyond the obvious, explore ambitious ideas, and build them into real-world projects.
 
-Here are some ideas to get you started:
+My interests are in **Artificial Intelligence, Machine Learning, Computer Vision, emerging technologies, and building things that create meaningful impact.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+This GitHub is where I document what I build — projects, experiments, ideas, failures, improvements, and everything I learn along the way.
+
+> **“Solving a problem is only the beginning; what truly matters is the impact the solution creates.”**
+
+### What I work with
+
+`Python` `AI/ML` `Computer Vision` `OpenCV` `YOLOv8` `Data Science` `SQL` `React` `Git`
+
+### Currently
+
+Building new projects, strengthening my technical skills, exploring emerging technologies, and turning ideas into working systems.
+
+---
+
+**I build with purpose to shape what comes next. Let the work speak and the ideas create impact.**
